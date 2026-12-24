@@ -5,8 +5,8 @@
 
 A Python-based movie recommendation system that identifies films with similar genre profiles using multi-hot genre encoding and cosine similarity. The project also implements a popularity-based baseline to compare recommendation strategies.
 
-> **Author:** [Your Name]  
-> **Contact:** [Your Email or Phone]  
+> **Author:** [Ahmed Hisham]  
+> **Contact:** [Ahmed HIsham]  
 > **Program:** Elevvo Internship
 
 ## Project Overview
